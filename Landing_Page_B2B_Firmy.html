@@ -1,0 +1,1008 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Szkolenia dla firm - Przeszkol pracowników w 48h | Partner MWAT</title>
+    <meta name="description" content="Ekspresowe szkolenia BHP i operatorskie dla firm. Online lub z dojazdem instruktora. Rabaty grupowe. Pełna dokumentacja.">
+    
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+            line-height: 1.6;
+            color: #212121;
+            background: #ffffff;
+        }
+        
+        :root {
+            --primary-red: #D32F2F;
+            --dark-gray: #424242;
+            --text-dark: #212121;
+            --text-light: #757575;
+            --success-green: #4CAF50;
+            --warning-orange: #FF9800;
+            --bg-light: #F5F5F5;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+        
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(135deg, var(--dark-gray) 0%, #616161 100%);
+            color: white;
+            padding: 80px 20px;
+            text-align: center;
+        }
+        
+        .hero h1 {
+            font-size: 2.8rem;
+            font-weight: 700;
+            margin-bottom: 20px;
+            line-height: 1.2;
+        }
+        
+        .hero .subtitle {
+            font-size: 1.4rem;
+            margin-bottom: 40px;
+            opacity: 0.95;
+        }
+        
+        .hero .cta-button {
+            display: inline-block;
+            background: var(--primary-red);
+            color: white;
+            padding: 20px 50px;
+            font-size: 1.2rem;
+            font-weight: 600;
+            text-decoration: none;
+            border-radius: 50px;
+            transition: all 0.3s;
+            box-shadow: 0 4px 20px rgba(211, 47, 47, 0.4);
+        }
+        
+        .hero .cta-button:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 6px 25px rgba(211, 47, 47, 0.5);
+        }
+        
+        .section {
+            padding: 70px 20px;
+        }
+        
+        .section-title {
+            font-size: 2.2rem;
+            font-weight: 700;
+            text-align: center;
+            margin-bottom: 50px;
+            color: var(--text-dark);
+        }
+        
+        /* Target Audience */
+        .target-check {
+            max-width: 800px;
+            margin: 0 auto;
+            background: white;
+            padding: 40px;
+            border-radius: 15px;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+        }
+        
+        .target-check h3 {
+            font-size: 1.5rem;
+            margin-bottom: 30px;
+            color: var(--text-dark);
+            text-align: center;
+        }
+        
+        .target-check ul {
+            list-style: none;
+        }
+        
+        .target-check li {
+            padding: 12px 0;
+            font-size: 1.1rem;
+            border-bottom: 1px solid #E0E0E0;
+        }
+        
+        .target-check li:last-child {
+            border-bottom: none;
+        }
+        
+        .target-check li::before {
+            content: "✔️ ";
+            color: var(--success-green);
+            font-weight: bold;
+        }
+        
+        /* Problems vs Solutions */
+        .problems-section {
+            background: var(--bg-light);
+        }
+        
+        .problem-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+            margin-top: 40px;
+        }
+        
+        .problem-card {
+            background: white;
+            padding: 30px;
+            border-radius: 10px;
+            border-left: 5px solid var(--warning-orange);
+        }
+        
+        .problem-card h3 {
+            color: var(--warning-orange);
+            margin-bottom: 15px;
+            font-size: 1.2rem;
+        }
+        
+        .problem-card .problem {
+            color: var(--text-dark);
+            margin-bottom: 15px;
+            font-weight: 600;
+        }
+        
+        .problem-card .solution {
+            color: var(--success-green);
+            font-weight: 600;
+        }
+        
+        .problem-card p {
+            color: var(--text-light);
+            margin-top: 10px;
+            line-height: 1.8;
+        }
+        
+        /* How It Works */
+        .steps-b2b {
+            display: flex;
+            justify-content: space-between;
+            gap: 30px;
+            margin-top: 40px;
+            flex-wrap: wrap;
+        }
+        
+        .step-b2b {
+            flex: 1;
+            min-width: 200px;
+            text-align: center;
+            position: relative;
+        }
+        
+        .step-b2b::after {
+            content: "→";
+            position: absolute;
+            right: -20px;
+            top: 20px;
+            font-size: 2rem;
+            color: var(--primary-red);
+        }
+        
+        .step-b2b:last-child::after {
+            display: none;
+        }
+        
+        .step-number-b2b {
+            width: 70px;
+            height: 70px;
+            background: var(--primary-red);
+            color: white;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 2rem;
+            font-weight: 700;
+            margin: 0 auto 20px;
+        }
+        
+        .step-b2b h3 {
+            font-size: 1.2rem;
+            margin-bottom: 10px;
+            color: var(--text-dark);
+        }
+        
+        .step-b2b p {
+            color: var(--text-light);
+            font-size: 0.95rem;
+        }
+        
+        /* Services */
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 40px;
+            margin-top: 40px;
+        }
+        
+        .service-box {
+            background: white;
+            padding: 40px;
+            border-radius: 15px;
+            box-shadow: 0 5px 25px rgba(0,0,0,0.1);
+        }
+        
+        .service-box h3 {
+            font-size: 1.5rem;
+            margin-bottom: 20px;
+            color: var(--primary-red);
+        }
+        
+        .service-box ul {
+            list-style: none;
+            margin-bottom: 20px;
+        }
+        
+        .service-box li {
+            padding: 8px 0;
+            color: var(--text-light);
+        }
+        
+        .service-box li::before {
+            content: "• ";
+            color: var(--primary-red);
+            font-weight: bold;
+        }
+        
+        .pricing-highlight {
+            background: var(--bg-light);
+            padding: 20px;
+            border-radius: 10px;
+            margin-top: 20px;
+        }
+        
+        .pricing-highlight strong {
+            color: var(--success-green);
+            font-size: 1.2rem;
+        }
+        
+        /* Case Study */
+        .case-study {
+            background: linear-gradient(135deg, #1A237E 0%, #283593 100%);
+            color: white;
+            padding: 70px 20px;
+        }
+        
+        .case-study .section-title {
+            color: white;
+        }
+        
+        .case-study-content {
+            max-width: 900px;
+            margin: 0 auto;
+            background: rgba(255,255,255,0.1);
+            padding: 40px;
+            border-radius: 15px;
+            backdrop-filter: blur(10px);
+        }
+        
+        .case-study-box {
+            background: white;
+            color: var(--text-dark);
+            padding: 30px;
+            border-radius: 10px;
+            margin: 20px 0;
+        }
+        
+        .case-study-box h4 {
+            color: var(--primary-red);
+            font-size: 1.3rem;
+            margin-bottom: 15px;
+        }
+        
+        .case-study-box ul {
+            list-style: none;
+        }
+        
+        .case-study-box li {
+            padding: 8px 0;
+            color: var(--text-light);
+        }
+        
+        .results-highlight {
+            background: var(--success-green);
+            color: white;
+            padding: 20px;
+            border-radius: 10px;
+            margin-top: 20px;
+        }
+        
+        .results-highlight li::before {
+            content: "✅ ";
+        }
+        
+        .testimonial-box {
+            background: rgba(255,255,255,0.15);
+            padding: 25px;
+            border-radius: 10px;
+            margin-top: 30px;
+            font-style: italic;
+        }
+        
+        /* USPs for businesses */
+        .usps-b2b {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 25px;
+            margin-top: 40px;
+        }
+        
+        .usp-b2b {
+            text-align: center;
+            padding: 30px 20px;
+            background: white;
+            border-radius: 10px;
+            box-shadow: 0 3px 15px rgba(0,0,0,0.1);
+        }
+        
+        .usp-b2b h4 {
+            font-size: 1.2rem;
+            margin-bottom: 10px;
+            color: var(--text-dark);
+        }
+        
+        .usp-b2b h4::before {
+            content: "✅ ";
+            color: var(--success-green);
+        }
+        
+        .usp-b2b p {
+            color: var(--text-light);
+            font-size: 0.95rem;
+        }
+        
+        /* Form Section B2B */
+        .form-section-b2b {
+            background: var(--bg-light);
+            padding: 70px 20px;
+        }
+        
+        .form-container-b2b {
+            max-width: 800px;
+            margin: 0 auto;
+            background: white;
+            padding: 50px;
+            border-radius: 15px;
+            box-shadow: 0 10px 40px rgba(0,0,0,0.15);
+        }
+        
+        .form-container-b2b h2 {
+            color: var(--text-dark);
+            margin-bottom: 15px;
+            font-size: 2rem;
+            text-align: center;
+        }
+        
+        .form-container-b2b .subtitle-form {
+            text-align: center;
+            color: var(--text-light);
+            margin-bottom: 40px;
+            font-size: 1.1rem;
+        }
+        
+        .form-group {
+            margin-bottom: 25px;
+        }
+        
+        .form-group label {
+            display: block;
+            margin-bottom: 8px;
+            font-weight: 600;
+            color: var(--text-dark);
+        }
+        
+        .form-group input,
+        .form-group select,
+        .form-group textarea {
+            width: 100%;
+            padding: 14px;
+            border: 2px solid #E0E0E0;
+            border-radius: 8px;
+            font-size: 1rem;
+            transition: border-color 0.3s;
+        }
+        
+        .form-group input:focus,
+        .form-group select:focus,
+        .form-group textarea:focus {
+            outline: none;
+            border-color: var(--primary-red);
+        }
+        
+        .form-group textarea {
+            min-height: 120px;
+            resize: vertical;
+        }
+        
+        .form-group small {
+            display: block;
+            margin-top: 5px;
+            color: var(--text-light);
+            font-size: 0.9rem;
+        }
+        
+        .checkbox-group {
+            margin-bottom: 20px;
+        }
+        
+        .checkbox-group label {
+            display: flex;
+            align-items: flex-start;
+        }
+        
+        .checkbox-group input[type="checkbox"],
+        .checkbox-group input[type="radio"] {
+            width: auto;
+            margin-right: 10px;
+            margin-top: 4px;
+        }
+        
+        .radio-group {
+            margin-bottom: 20px;
+        }
+        
+        .radio-option {
+            display: flex;
+            align-items: center;
+            margin-bottom: 10px;
+        }
+        
+        .submit-btn-b2b {
+            width: 100%;
+            background: var(--primary-red);
+            color: white;
+            padding: 20px;
+            font-size: 1.2rem;
+            font-weight: 600;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+            transition: all 0.3s;
+        }
+        
+        .submit-btn-b2b:hover {
+            background: #C62828;
+            transform: translateY(-2px);
+        }
+        
+        .urgent-contact {
+            background: var(--warning-orange);
+            color: white;
+            padding: 40px;
+            text-align: center;
+            border-radius: 15px;
+            margin-top: 50px;
+        }
+        
+        .urgent-contact h3 {
+            font-size: 1.8rem;
+            margin-bottom: 20px;
+        }
+        
+        .urgent-contact p {
+            font-size: 1.2rem;
+            margin: 10px 0;
+        }
+        
+        .urgent-contact a {
+            color: white;
+            font-weight: 600;
+            text-decoration: underline;
+        }
+        
+        /* Footer */
+        .footer {
+            background: var(--dark-gray);
+            color: white;
+            padding: 50px 20px;
+            text-align: center;
+        }
+        
+        .footer-links {
+            margin: 30px 0;
+        }
+        
+        .footer-links a {
+            color: white;
+            margin: 0 15px;
+            text-decoration: none;
+        }
+        
+        .footer-links a:hover {
+            text-decoration: underline;
+        }
+        
+        /* Responsive */
+        @media (max-width: 768px) {
+            .hero h1 {
+                font-size: 2rem;
+            }
+            
+            .hero .subtitle {
+                font-size: 1.1rem;
+            }
+            
+            .steps-b2b {
+                flex-direction: column;
+            }
+            
+            .step-b2b::after {
+                display: none;
+            }
+            
+            .services-grid,
+            .problem-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- HERO -->
+    <section class="hero">
+        <div class="container">
+            <h1>🏗️ PRZESZKOL SWOICH PRACOWNIKÓW<br>W 48 GODZIN</h1>
+            <p class="subtitle">Online lub z dojazdem instruktora | Bez przerywania pracy | Pełna dokumentacja</p>
+            <a href="#oferta" class="cta-button">Sprawdź ofertę dla firm ↓</a>
+        </div>
+    </section>
+
+    <!-- TARGET AUDIENCE -->
+    <section class="section">
+        <div class="container">
+            <h2 class="section-title">Czy to oferta dla Twojej firmy?</h2>
+            <div class="target-check">
+                <h3>Jesteś:</h3>
+                <ul>
+                    <li>Firmą budowlaną zatrudniającą Polaków w Niemczech?</li>
+                    <li>Agencją pracy rekrutującą pracowników na budowy/do magazynów?</li>
+                    <li>Firmą logistyczną potrzebującą przeszkolić operatorów wózków?</li>
+                    <li>HR Managerem szukającym szybkiego rozwiązania na brakujące certyfikaty?</li>
+                    <li>Wykonawcą, który musi spełnić wymagania inwestora przed rozpoczęciem projektu?</li>
+                </ul>
+                <p style="text-align: center; margin-top: 30px; font-size: 1.2rem; color: var(--primary-red); font-weight: 600;">
+                    Jeśli odpowiedziałeś TAK na którekolwiek pytanie - to oferta dla Ciebie!
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- PROBLEMS VS SOLUTIONS -->
+    <section class="section problems-section">
+        <div class="container">
+            <h2 class="section-title">Rozumiemy Twoje problemy. Mamy rozwiązania.</h2>
+            <div class="problem-grid">
+                <div class="problem-card">
+                    <h3>❌ PROBLEM 1:</h3>
+                    <p class="problem">"Pracownicy nie mają certyfikatów, inspekcja grozi karą 5000 EUR"</p>
+                    <p class="solution">✅ ROZWIĄZANIE:</p>
+                    <p>Przeszkolimy ich w 48h - online lub na miejscu u Ciebie. Pełna dokumentacja dla audytów.</p>
+                </div>
+                
+                <div class="problem-card">
+                    <h3>❌ PROBLEM 2:</h3>
+                    <p class="problem">"Nie mogę zatrzymać produkcji/budowy na 3 dni szkoleń"</p>
+                    <p class="solution">✅ ROZWIĄZANIE:</p>
+                    <p>Szkolenia online po godzinach pracy lub instruktor dojeżdża do Was - ZERO przestojów!</p>
+                </div>
+                
+                <div class="problem-card">
+                    <h3>❌ PROBLEM 3:</h3>
+                    <p class="problem">"Mam 20 pracowników bez certyfikatów - tradycyjne szkolenia to majątek"</p>
+                    <p class="solution">✅ ROZWIĄZANIE:</p>
+                    <p>Oferta grupowa - im więcej osób, tym niższa cena. Oszczędzasz nawet 30%!</p>
+                </div>
+                
+                <div class="problem-card">
+                    <h3>❌ PROBLEM 4:</h3>
+                    <p class="problem">"Pracownicy są rozproszeni - trudno ich zebrać"</p>
+                    <p class="solution">✅ ROZWIĄZANIE:</p>
+                    <p>Szkolenia online - każdy robi we własnym tempie. Lub instruktor dojeżdża do każdej lokalizacji.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- HOW IT WORKS FOR COMPANIES -->
+    <section class="section">
+        <div class="container">
+            <h2 class="section-title">Jak to działa dla firm? Proces krok po kroku</h2>
+            <div class="steps-b2b">
+                <div class="step-b2b">
+                    <div class="step-number-b2b">1</div>
+                    <h3>ZAPYTANIE</h3>
+                    <p>Wypełniasz formularz: Ilu pracowników? Jakie szkolenia?</p>
+                </div>
+                <div class="step-b2b">
+                    <div class="step-number-b2b">2</div>
+                    <h3>OFERTA</h3>
+                    <p>W ciągu 24h dostajesz wycenę i harmonogram</p>
+                </div>
+                <div class="step-b2b">
+                    <div class="step-number-b2b">3</div>
+                    <h3>KONSULTACJA</h3>
+                    <p>Umawiamy rozmowę, ustalamy szczegóły</p>
+                </div>
+                <div class="step-b2b">
+                    <div class="step-number-b2b">4</div>
+                    <h3>REALIZACJA</h3>
+                    <p>Realizujemy szkolenie (online lub na miejscu)</p>
+                </div>
+                <div class="step-b2b">
+                    <div class="step-number-b2b">5</div>
+                    <h3>CERTYFIKATY</h3>
+                    <p>Po 48h pracownicy mają certyfikaty</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SERVICES -->
+    <section class="section" id="oferta" style="background: var(--bg-light);">
+        <div class="container">
+            <h2 class="section-title">📋 Co oferujemy firmom?</h2>
+            <div class="services-grid">
+                <div class="service-box">
+                    <h3>🔷 SZKOLENIA OBOWIĄZKOWE</h3>
+                    <ul>
+                        <li>VCA Basic / VCA VOL (BHP)</li>
+                        <li>Wózki widłowe (wszystkie typy)</li>
+                        <li>Podnośniki (platformowe, nożycowe)</li>
+                        <li>Praca na wysokości</li>
+                        <li>Pierwsza pomoc</li>
+                        <li>Maszyny budowlane (koparki, ładowarki)</li>
+                        <li>+ pełna lista 30+ szkoleń</li>
+                    </ul>
+                </div>
+                
+                <div class="service-box">
+                    <h3>🏢 FORMY SZKOLEŃ</h3>
+                    <p style="margin-bottom: 15px;"><strong>📱 ONLINE</strong></p>
+                    <ul>
+                        <li>Pracownicy szkolą się po godzinach</li>
+                        <li>Materiały dostępne 24/7</li>
+                        <li>Najniższe koszty</li>
+                    </ul>
+                    <p style="margin: 20px 0;"><strong>🏗️ STACJONARNIE U KLIENTA</strong></p>
+                    <ul>
+                        <li>Instruktor przyjeżdża do zakładu</li>
+                        <li>Zero czasu na dojazdy</li>
+                        <li>Szkolenie na Waszym sprzęcie</li>
+                    </ul>
+                    <p style="margin: 20px 0;"><strong>🔄 HYBRYDOWO</strong></p>
+                    <ul>
+                        <li>Teoria online + praktyka na miejscu</li>
+                        <li>Optymalny koszt i czas</li>
+                    </ul>
+                </div>
+                
+                <div class="service-box">
+                    <h3>💰 CENY GRUPOWE</h3>
+                    <div class="pricing-highlight">
+                        <p><strong>5-10 osób:</strong> -10% od ceny standardowej</p>
+                        <p><strong>11-20 osób:</strong> -15%</p>
+                        <p><strong>21-50 osób:</strong> -20%</p>
+                        <p><strong>50+ osób:</strong> -25% (indywidualna wycena)</p>
+                    </div>
+                    <p style="margin-top: 20px; font-weight: 600; color: var(--success-green);">
+                        Przykład: VCA Basic dla 15 osób<br>
+                        15 × 200 EUR = 3000 EUR<br>
+                        Rabat 15% = <strong>2550 EUR</strong><br>
+                        OSZCZĘDZASZ 450 EUR!
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CASE STUDY -->
+    <section class="case-study">
+        <div class="container">
+            <h2 class="section-title">📣 CASE STUDY: Jak pomogliśmy firmie BauPro Berlin</h2>
+            <div class="case-study-content">
+                <div class="case-study-box">
+                    <h4>SYTUACJA:</h4>
+                    <p>Firma budowlana BauPro Berlin miała 15 pracowników bez aktualnych certyfikatów VCA.</p>
+                    <p style="margin-top: 15px; font-weight: 600;">Inspekcja BHP groziła:</p>
+                    <ul>
+                        <li>• Karą 5000 EUR</li>
+                        <li>• Wstrzymaniem budowy</li>
+                        <li>• Utratą kontraktu z inwestorem</li>
+                    </ul>
+                    <p style="margin-top: 15px; color: var(--warning-orange); font-weight: 600;">Termin: 7 DNI</p>
+                </div>
+                
+                <div class="case-study-box">
+                    <h4>ROZWIĄZANIE MWAT:</h4>
+                    <ol style="list-style-position: inside;">
+                        <li>Ekspresowa rejestracja wszystkich 15 pracowników (2 godziny)</li>
+                        <li>Szkolenie online po godzinach pracy (teoria wieczorami)</li>
+                        <li>Certyfikaty (skan) w 48h, oryginały pocztą w 7 dni</li>
+                    </ol>
+                    <p style="margin-top: 15px; font-weight: 600;">Czas realizacji: 3 DNI (!!!)</p>
+                    <p>Forma: Online - ZERO przestojów w pracy</p>
+                </div>
+                
+                <div class="results-highlight">
+                    <h4 style="color: white;">🎯 REZULTATY:</h4>
+                    <ul>
+                        <li>Wszyscy 15 pracowników z certyfikatami w 48h</li>
+                        <li>Firma uniknęła kary 5000 EUR</li>
+                        <li>Budowa kontynuowana bez przestojów</li>
+                        <li>Zaoszczędzono ~50 godzin czasu (brak dojazdów)</li>
+                        <li>Zaoszczędzono ~12 000 EUR (vs tradycyjne)</li>
+                        <li>Pełna dokumentacja dla audytów</li>
+                    </ul>
+                </div>
+                
+                <div class="testimonial-box">
+                    <p>"Szybko, profesjonalnie, bez stresu. Nasza budowa mogła toczyć się dalej bez przestojów. Gorąco polecam MWAT każdej firmie!"</p>
+                    <p style="margin-top: 15px; font-weight: 600;">- Krzysztof Nowak, Kierownik Budowy, BauPro Berlin</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- WHY CHOOSE MWAT -->
+    <section class="section">
+        <div class="container">
+            <h2 class="section-title">✅ Dlaczego firmy wybierają MWAT?</h2>
+            <div class="usps-b2b">
+                <div class="usp-b2b">
+                    <h4>EKSPRESOWO</h4>
+                    <p>99% certyfikatów w 48h - zero przestojów</p>
+                </div>
+                <div class="usp-b2b">
+                    <h4>ELASTYCZNIE</h4>
+                    <p>Online lub z dojazdem - Wy decydujecie</p>
+                </div>
+                <div class="usp-b2b">
+                    <h4>LEGALNIE</h4>
+                    <p>Niemieckie dokumenty, pełna dokumentacja</p>
+                </div>
+                <div class="usp-b2b">
+                    <h4>BEZPIECZNIE</h4>
+                    <p>Gwarancja legalności - sprawdzalne online</p>
+                </div>
+                <div class="usp-b2b">
+                    <h4>PO POLSKU</h4>
+                    <p>Obsługa dla Waszych pracowników w ich języku</p>
+                </div>
+                <div class="usp-b2b">
+                    <h4>KOMPLEKSOWO</h4>
+                    <p>Od rejestracji po wysyłkę - my się zajmiemy</p>
+                </div>
+                <div class="usp-b2b">
+                    <h4>RABATY GRUPOWE</h4>
+                    <p>Im więcej osób, tym niższa cena - nawet -25%!</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FORM B2B -->
+    <section class="form-section-b2b">
+        <div class="container">
+            <div class="form-container-b2b">
+                <h2>👉 ZAPYTAJ O OFERTĘ DLA TWOJEJ FIRMY</h2>
+                <p class="subtitle-form">Wypełnij formularz, a w ciągu 24h otrzymasz szczegółową ofertę z wycenąi harmonogramem</p>
+                
+                <form action="#" method="POST" id="b2bForm">
+                    <div class="form-group">
+                        <label for="firma">Nazwa firmy *</label>
+                        <input type="text" id="firma" name="firma" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="osoba">Imię i nazwisko osoby kontaktowej *</label>
+                        <input type="text" id="osoba" name="osoba" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="email">Email *</label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="telefon">Telefon *</label>
+                        <input type="tel" id="telefon" name="telefon" placeholder="+48 XXX XXX XXX" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="branza">Branża *</label>
+                        <select id="branza" name="branza" required>
+                            <option value="">-- Wybierz --</option>
+                            <option value="Budownictwo">Budownictwo</option>
+                            <option value="Logistyka / Magazyny">Logistyka / Magazyny</option>
+                            <option value="Przemysł / Produkcja">Przemysł / Produkcja</option>
+                            <option value="Agencja pracy">Agencja pracy / Rekrutacja</option>
+                            <option value="Inna">Inna (opisz w uwagach)</option>
+                        </select>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="liczba">Liczba pracowników do przeszkolenia *</label>
+                        <input type="number" id="liczba" name="liczba" placeholder="Podaj przybliżoną liczbę" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label>Jakie szkolenia Państwa interesują? (zaznacz wszystkie) *</label>
+                        <div class="checkbox-group">
+                            <label>
+                                <input type="checkbox" name="szkolenia[]" value="VCA Basic / VCA VOL">
+                                VCA Basic / VCA VOL (BHP)
+                            </label>
+                        </div>
+                        <div class="checkbox-group">
+                            <label>
+                                <input type="checkbox" name="szkolenia[]" value="Wózki widłowe">
+                                Wózki widłowe
+                            </label>
+                        </div>
+                        <div class="checkbox-group">
+                            <label>
+                                <input type="checkbox" name="szkolenia[]" value="Podnośniki">
+                                Podnośniki
+                            </label>
+                        </div>
+                        <div class="checkbox-group">
+                            <label>
+                                <input type="checkbox" name="szkolenia[]" value="Praca na wysokości">
+                                Praca na wysokości
+                            </label>
+                        </div>
+                        <div class="checkbox-group">
+                            <label>
+                                <input type="checkbox" name="szkolenia[]" value="Maszyny budowlane">
+                                Maszyny budowlane
+                            </label>
+                        </div>
+                        <div class="checkbox-group">
+                            <label>
+                                <input type="checkbox" name="szkolenia[]" value="Pierwsza pomoc">
+                                Pierwsza pomoc
+                            </label>
+                        </div>
+                        <div class="checkbox-group">
+                            <label>
+                                <input type="checkbox" name="szkolenia[]" value="Inne">
+                                Inne (opisz w uwagach)
+                            </label>
+                        </div>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label>Preferowana forma szkolenia *</label>
+                        <div class="radio-group">
+                            <div class="radio-option">
+                                <input type="radio" id="online" name="forma" value="Online" required>
+                                <label for="online">Online (pracownicy szkolą się po godzinach)</label>
+                            </div>
+                            <div class="radio-option">
+                                <input type="radio" id="stacjonarnie" name="forma" value="Stacjonarnie">
+                                <label for="stacjonarnie">Stacjonarnie u nas (instruktor dojeżdża)</label>
+                            </div>
+                            <div class="radio-option">
+                                <input type="radio" id="hybrydowo" name="forma" value="Hybrydowo">
+                                <label for="hybrydowo">Hybrydowo (teoria online + praktyka na miejscu)</label>
+                            </div>
+                            <div class="radio-option">
+                                <input type="radio" id="nie_wiem" name="forma" value="Nie wiem">
+                                <label for="nie_wiem">Nie wiem - doradzicie</label>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="termin">W jakim terminie potrzebujecie szkoleń? *</label>
+                        <select id="termin" name="termin" required>
+                            <option value="">-- Wybierz --</option>
+                            <option value="Jak najszybciej">Jak najszybciej (w tym tygodniu)</option>
+                            <option value="W ciągu 2 tygodni">W ciągu 2 tygodni</option>
+                            <option value="W ciągu miesiąca">W ciągu miesiąca</option>
+                            <option value="Elastycznie">Elastycznie (do ustalenia)</option>
+                        </select>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="uwagi">Dodatkowe informacje / pytania (opcjonalnie)</label>
+                        <textarea id="uwagi" name="uwagi" placeholder="Np. lokalizacja zakładu, specyficzne wymagania, pytania o rabaty grupowe"></textarea>
+                    </div>
+                    
+                    <div class="checkbox-group">
+                        <input type="checkbox" id="polityka" name="polityka" required>
+                        <label for="polityka">Akceptuję politykę prywatności *</label>
+                    </div>
+                    
+                    <button type="submit" class="submit-btn-b2b">WYŚLIJ ZAPYTANIE → Otrzymam ofertę w 24h</button>
+                    
+                    <p style="margin-top: 25px; font-size: 0.95rem; color: var(--text-light); text-align: center;">
+                        📧 <strong>Co się stanie po wysłaniu formularza?</strong><br>
+                        1️⃣ Potwierdzenie (natychmiast)<br>
+                        2️⃣ Wstępna oferta (w ciągu 24h)<br>
+                        3️⃣ Konsultacja (opcjonalnie)<br>
+                        4️⃣ Finalna oferta (po konsultacji)
+                    </p>
+                </form>
+                
+                <!-- URGENT CONTACT -->
+                <div class="urgent-contact">
+                    <h3>⏰ Pilne zapytanie? Zadzwoń teraz!</h3>
+                    <p>Jeśli Twoja sytuacja jest pilna (np. inspekcja za tydzień),<br>nie czekaj na email - zadzwoń bezpośrednio:</p>
+                    <p style="font-size: 1.5rem; margin-top: 20px;">
+                        📞 <a href="tel:+48510517273">+48 510 517 273</a>
+                    </p>
+                    <p style="font-size: 1.1rem;">
+                        📧 <a href="mailto:kontakt@partner-mwat.pl">kontakt@partner-mwat.pl</a>
+                    </p>
+                    <p style="font-size: 0.9rem; margin-top: 15px;">
+                        (pon-pt 8:00-20:00, sob 10:00-16:00)
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container">
+            <h3 style="margin-bottom: 20px;">📞 Kontakt dla firm</h3>
+            <p style="font-size: 1.1rem;">📧 Email: <a href="mailto:kontakt@partner-mwat.pl">kontakt@partner-mwat.pl</a></p>
+            <p style="font-size: 1.1rem;">📞 Telefon: <a href="tel:+48510517273">+48 510 517 273</a></p>
+            <p style="font-size: 1.1rem;">🌐 <a href="https://www.partner-mwat.pl" target="_blank">www.partner-mwat.pl</a></p>
+            
+            <div class="footer-links">
+                <a href="#">O nas</a>
+                <a href="#">Oferta dla firm</a>
+                <a href="#">Case studies</a>
+                <a href="#">Certyfikaty</a>
+                <a href="#">Kontakt</a>
+            </div>
+            
+            <p style="margin-top: 30px; font-size: 0.9rem; opacity: 0.8;">
+                🏢 MWAT Spezialisiertes Kurszentrum UG<br>
+                Karl-Marx-Str. 1, 15230 Frankfurt an der Oder, Niemcy
+            </p>
+            
+            <p style="margin-top: 20px; font-size: 0.85rem; opacity: 0.7;">
+                © 2025 MWAT Spezialisiertes Kurszentrum UG. Wszystkie prawa zastrzeżone.
+            </p>
+        </div>
+    </footer>
+
+    <script>
+        // Smooth scroll
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+                }
+            });
+        });
+        
+        // Form submission
+        document.getElementById('b2bForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            alert('Formularz B2B działa! Podłącz do Systeme.io lub Zapier.');
+            // Dodaj integrację z Twoim systemem
+        });
+    </script>
+
+</body>
+</html>

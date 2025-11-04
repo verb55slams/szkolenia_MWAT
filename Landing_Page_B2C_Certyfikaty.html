@@ -1,0 +1,793 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Certyfikat do pracy w Niemczech w 48h | Partner MWAT</title>
+    <meta name="description" content="Zdobądź certyfikaty VCA, wózki widłowe, podnośniki w 48 godzin online. Bez wychodzenia z domu. Płatność po otrzymaniu skanu.">
+    
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+            line-height: 1.6;
+            color: #212121;
+            background: #ffffff;
+        }
+        
+        /* Colors */
+        :root {
+            --primary-red: #D32F2F;
+            --dark-gray: #424242;
+            --text-dark: #212121;
+            --text-light: #757575;
+            --success-green: #4CAF50;
+            --bg-light: #F5F5F5;
+        }
+        
+        /* Container */
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+        
+        /* Header / Hero Section */
+        .hero {
+            background: linear-gradient(135deg, var(--primary-red) 0%, #C62828 100%);
+            color: white;
+            padding: 60px 20px;
+            text-align: center;
+        }
+        
+        .hero h1 {
+            font-size: 2.5rem;
+            font-weight: 700;
+            margin-bottom: 20px;
+            line-height: 1.2;
+        }
+        
+        .hero .subtitle {
+            font-size: 1.3rem;
+            margin-bottom: 30px;
+            opacity: 0.95;
+        }
+        
+        .hero .cta-button {
+            display: inline-block;
+            background: white;
+            color: var(--primary-red);
+            padding: 18px 40px;
+            font-size: 1.1rem;
+            font-weight: 600;
+            text-decoration: none;
+            border-radius: 50px;
+            transition: all 0.3s;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+        }
+        
+        .hero .cta-button:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 6px 20px rgba(0,0,0,0.3);
+        }
+        
+        /* Section Styles */
+        .section {
+            padding: 60px 20px;
+        }
+        
+        .section-title {
+            font-size: 2rem;
+            font-weight: 700;
+            text-align: center;
+            margin-bottom: 50px;
+            color: var(--text-dark);
+        }
+        
+        /* How It Works */
+        .steps {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 40px;
+            margin-top: 40px;
+        }
+        
+        .step {
+            text-align: center;
+            padding: 30px 20px;
+        }
+        
+        .step-number {
+            width: 60px;
+            height: 60px;
+            background: var(--primary-red);
+            color: white;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.8rem;
+            font-weight: 700;
+            margin: 0 auto 20px;
+        }
+        
+        .step h3 {
+            font-size: 1.3rem;
+            margin-bottom: 15px;
+            color: var(--text-dark);
+        }
+        
+        .step p {
+            color: var(--text-light);
+            font-size: 1rem;
+        }
+        
+        /* USPs */
+        .usps {
+            background: var(--bg-light);
+        }
+        
+        .usp-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+        }
+        
+        .usp-card {
+            background: white;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+        
+        .usp-card h3 {
+            font-size: 1.3rem;
+            margin-bottom: 15px;
+            color: var(--text-dark);
+        }
+        
+        .usp-card h3::before {
+            content: "✅ ";
+            color: var(--success-green);
+        }
+        
+        .usp-card p {
+            color: var(--text-light);
+            line-height: 1.8;
+        }
+        
+        /* Certificates Grid */
+        .certificates-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+            gap: 30px;
+            margin-top: 40px;
+        }
+        
+        .certificate-card {
+            background: white;
+            border: 2px solid #E0E0E0;
+            border-radius: 10px;
+            padding: 30px;
+            transition: all 0.3s;
+        }
+        
+        .certificate-card:hover {
+            border-color: var(--primary-red);
+            box-shadow: 0 5px 20px rgba(211, 47, 47, 0.15);
+            transform: translateY(-5px);
+        }
+        
+        .certificate-icon {
+            font-size: 2.5rem;
+            margin-bottom: 15px;
+        }
+        
+        .certificate-card h3 {
+            font-size: 1.3rem;
+            margin-bottom: 10px;
+            color: var(--text-dark);
+        }
+        
+        .certificate-card .subtitle-cert {
+            font-size: 0.9rem;
+            color: var(--text-light);
+            font-style: italic;
+            margin-bottom: 15px;
+        }
+        
+        .certificate-card ul {
+            list-style: none;
+            margin-bottom: 20px;
+        }
+        
+        .certificate-card ul li {
+            padding: 5px 0;
+            font-size: 0.95rem;
+            color: var(--text-light);
+        }
+        
+        .certificate-card .price {
+            font-size: 1.8rem;
+            font-weight: 700;
+            color: var(--primary-red);
+            margin: 20px 0;
+        }
+        
+        .certificate-card .btn-order {
+            display: block;
+            width: 100%;
+            background: var(--primary-red);
+            color: white;
+            padding: 15px;
+            text-align: center;
+            text-decoration: none;
+            border-radius: 8px;
+            font-weight: 600;
+            transition: all 0.3s;
+        }
+        
+        .certificate-card .btn-order:hover {
+            background: #C62828;
+            transform: translateY(-2px);
+        }
+        
+        /* Testimonials */
+        .testimonials {
+            background: var(--bg-light);
+        }
+        
+        .testimonial-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+        }
+        
+        .testimonial {
+            background: white;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+        
+        .testimonial-text {
+            font-style: italic;
+            color: var(--text-dark);
+            margin-bottom: 15px;
+            line-height: 1.8;
+        }
+        
+        .testimonial-author {
+            font-weight: 600;
+            color: var(--text-dark);
+        }
+        
+        .testimonial-stars {
+            color: #FFC107;
+            font-size: 1.2rem;
+            margin-bottom: 10px;
+        }
+        
+        /* FAQ */
+        .faq-item {
+            background: white;
+            border: 1px solid #E0E0E0;
+            border-radius: 8px;
+            padding: 25px;
+            margin-bottom: 15px;
+        }
+        
+        .faq-question {
+            font-size: 1.1rem;
+            font-weight: 600;
+            color: var(--text-dark);
+            margin-bottom: 10px;
+        }
+        
+        .faq-answer {
+            color: var(--text-light);
+            line-height: 1.8;
+        }
+        
+        /* Form Section */
+        .form-section {
+            background: linear-gradient(135deg, var(--dark-gray) 0%, #616161 100%);
+            color: white;
+            padding: 60px 20px;
+        }
+        
+        .form-container {
+            max-width: 700px;
+            margin: 0 auto;
+            background: white;
+            padding: 40px;
+            border-radius: 15px;
+            box-shadow: 0 10px 40px rgba(0,0,0,0.3);
+        }
+        
+        .form-container h2 {
+            color: var(--text-dark);
+            margin-bottom: 10px;
+            font-size: 2rem;
+        }
+        
+        .form-container p {
+            color: var(--text-light);
+            margin-bottom: 30px;
+        }
+        
+        .form-group {
+            margin-bottom: 20px;
+        }
+        
+        .form-group label {
+            display: block;
+            margin-bottom: 8px;
+            font-weight: 600;
+            color: var(--text-dark);
+        }
+        
+        .form-group input,
+        .form-group select,
+        .form-group textarea {
+            width: 100%;
+            padding: 12px;
+            border: 2px solid #E0E0E0;
+            border-radius: 8px;
+            font-size: 1rem;
+            transition: border-color 0.3s;
+        }
+        
+        .form-group input:focus,
+        .form-group select:focus,
+        .form-group textarea:focus {
+            outline: none;
+            border-color: var(--primary-red);
+        }
+        
+        .form-group textarea {
+            min-height: 100px;
+            resize: vertical;
+        }
+        
+        .checkbox-group {
+            display: flex;
+            align-items: flex-start;
+            margin-bottom: 15px;
+        }
+        
+        .checkbox-group input[type="checkbox"] {
+            width: auto;
+            margin-right: 10px;
+            margin-top: 4px;
+        }
+        
+        .checkbox-group label {
+            margin: 0;
+            font-weight: 400;
+        }
+        
+        .submit-btn {
+            width: 100%;
+            background: var(--primary-red);
+            color: white;
+            padding: 18px;
+            font-size: 1.1rem;
+            font-weight: 600;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+            transition: all 0.3s;
+        }
+        
+        .submit-btn:hover {
+            background: #C62828;
+            transform: translateY(-2px);
+        }
+        
+        /* Footer */
+        .footer {
+            background: var(--dark-gray);
+            color: white;
+            padding: 40px 20px;
+            text-align: center;
+        }
+        
+        .footer-contact {
+            margin-bottom: 20px;
+        }
+        
+        .footer-contact p {
+            margin: 10px 0;
+            font-size: 1.1rem;
+        }
+        
+        .footer-contact a {
+            color: white;
+            text-decoration: none;
+        }
+        
+        .footer-contact a:hover {
+            text-decoration: underline;
+        }
+        
+        /* Responsive */
+        @media (max-width: 768px) {
+            .hero h1 {
+                font-size: 1.8rem;
+            }
+            
+            .hero .subtitle {
+                font-size: 1.1rem;
+            }
+            
+            .section-title {
+                font-size: 1.6rem;
+            }
+            
+            .certificates-grid,
+            .testimonial-grid,
+            .usp-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- HERO SECTION -->
+    <section class="hero">
+        <div class="container">
+            <h1>🇩🇪 CERTYFIKAT DO PRACY W NIEMCZECH<br>W 48 GODZIN</h1>
+            <p class="subtitle">Bez wychodzenia z domu | Płatność po otrzymaniu skanu | W pełni legalny</p>
+            <a href="#zamow" class="cta-button">Zobacz dostępne szkolenia ↓</a>
+        </div>
+    </section>
+
+    <!-- HOW IT WORKS -->
+    <section class="section">
+        <div class="container">
+            <h2 class="section-title">Jak to działa? Prosto jak 1-2-3</h2>
+            <div class="steps">
+                <div class="step">
+                    <div class="step-number">1</div>
+                    <h3>WYBIERASZ SZKOLENIE</h3>
+                    <p>Wypełniasz formularz i wybierasz certyfikat, którego potrzebujesz</p>
+                </div>
+                <div class="step">
+                    <div class="step-number">2</div>
+                    <h3>SZKOLISZ SIĘ ONLINE</h3>
+                    <p>Otrzymujesz dostęp do materiałów (wideo, PDF, testy) - oglądasz kiedy chcesz, 24/7</p>
+                </div>
+                <div class="step">
+                    <div class="step-number">3</div>
+                    <h3>DOSTAJESZ CERTYFIKAT</h3>
+                    <p>Po 48h otrzymujesz skan certyfikatu na email. Płacisz DOPIERO wtedy! Oryginał dostarcza poczta.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- USPs -->
+    <section class="section usps">
+        <div class="container">
+            <h2 class="section-title">Dlaczego warto wybrać MWAT?</h2>
+            <div class="usp-grid">
+                <div class="usp-card">
+                    <h3>EKSPRESOWO</h3>
+                    <p>99% certyfikatów wystawiamy w 48 godzin. Nie czekasz tygodniami - zaczynasz pracę OD RAZU.</p>
+                </div>
+                <div class="usp-card">
+                    <h3>WYGODNIE</h3>
+                    <p>Szkolenie online, materiały dostępne 24/7. Oszczędzasz czas i pieniądze na dojazd.</p>
+                </div>
+                <div class="usp-card">
+                    <h3>LEGALNIE</h3>
+                    <p>Niemieckie dokumenty, zgodne z normami UE. Każdy certyfikat ma numer kontrolny - możesz sprawdzić online!</p>
+                </div>
+                <div class="usp-card">
+                    <h3>BEZPIECZNIE</h3>
+                    <p>Płacisz DOPIERO po otrzymaniu skanu certyfikatu. Zero ryzyka - najpierw widzisz dokument, potem płacisz.</p>
+                </div>
+                <div class="usp-card">
+                    <h3>PO POLSKU</h3>
+                    <p>Pełna obsługa w Twoim języku. Nie musisz znać niemieckiego - my wszystko dla Ciebie załatwimy.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CERTIFICATES -->
+    <section class="section" id="szkolenia">
+        <div class="container">
+            <h2 class="section-title">📋 Najpopularniejsze certyfikaty</h2>
+            <p style="text-align: center; color: var(--text-light); margin-bottom: 40px; font-size: 1.1rem;">
+                Wybierz szkolenie, którego potrzebujesz:
+            </p>
+            
+            <div class="certificates-grid">
+                <!-- Certificate 1 -->
+                <div class="certificate-card">
+                    <div class="certificate-icon">🔷</div>
+                    <h3>VCA BASIC / VCA VOL (SCC 017/018)</h3>
+                    <p class="subtitle-cert">Odpowiednik BHP - OBOWIĄZKOWY na większości budów</p>
+                    <ul>
+                        <li><strong>Dla kogo:</strong> Pracownicy budowlani, montażyści, przemysł</li>
+                        <li><strong>Zakres:</strong> Bezpieczeństwo pracy, procedury awaryjne</li>
+                        <li><strong>Czas:</strong> 48h na skan, oryginał pocztą</li>
+                    </ul>
+                    <div class="price">200 EUR</div>
+                    <a href="#zamow" class="btn-order">Zamawiam VCA</a>
+                </div>
+
+                <!-- Certificate 2 -->
+                <div class="certificate-card">
+                    <div class="certificate-icon">🚜</div>
+                    <h3>WÓZKI WIDŁOWE</h3>
+                    <p class="subtitle-cert">Uprawnienia do obsługi WSZYSTKICH typów wózków widłowych</p>
+                    <ul>
+                        <li><strong>Dla kogo:</strong> Magazynierzy, logistyka</li>
+                        <li><strong>Zakres:</strong> Obsługa wózków, transport wewnętrzny</li>
+                        <li><strong>Czas:</strong> 48h na skan</li>
+                    </ul>
+                    <div class="price">150 EUR</div>
+                    <a href="#zamow" class="btn-order">Zamawiam wózki</a>
+                </div>
+
+                <!-- Certificate 3 -->
+                <div class="certificate-card">
+                    <div class="certificate-icon">⬆️</div>
+                    <h3>PODNOŚNIKI</h3>
+                    <p class="subtitle-cert">Uprawnienia do pracy na wysokości z użyciem podnośników</p>
+                    <ul>
+                        <li><strong>Dla kogo:</strong> Monterzy, serwisanci</li>
+                        <li><strong>Zakres:</strong> Obsługa podnośników, praca na wysokości</li>
+                        <li><strong>Czas:</strong> 48h na skan</li>
+                    </ul>
+                    <div class="price">150 EUR</div>
+                    <a href="#zamow" class="btn-order">Zamawiam podnośniki</a>
+                </div>
+
+                <!-- Certificate 4 -->
+                <div class="certificate-card">
+                    <div class="certificate-icon">📐</div>
+                    <h3>PRACA NA WYSOKOŚCI</h3>
+                    <p class="subtitle-cert">Podstawowe uprawnienia do prac wysokościowych</p>
+                    <ul>
+                        <li><strong>Dla kogo:</strong> Monterzy, malarze, pracownicy dachowi</li>
+                        <li><strong>Zakres:</strong> Bezpieczeństwo na wysokości</li>
+                        <li><strong>Czas:</strong> 48h na skan</li>
+                    </ul>
+                    <div class="price">120 EUR</div>
+                    <a href="#zamow" class="btn-order">Zamawiam pracę na wysokości</a>
+                </div>
+
+                <!-- Certificate 5 -->
+                <div class="certificate-card">
+                    <div class="certificate-icon">🏗️</div>
+                    <h3>MASZYNY BUDOWLANE</h3>
+                    <p class="subtitle-cert">Operator koparek, ładowarek, ładowarek teleskopowych</p>
+                    <ul>
+                        <li><strong>Dla kogo:</strong> Operatorzy maszyn na budowach</li>
+                        <li><strong>Zakres:</strong> Obsługa maszyn ziemnych</li>
+                        <li><strong>Czas:</strong> 48h na skan</li>
+                    </ul>
+                    <div class="price">180 EUR</div>
+                    <a href="#zamow" class="btn-order">Zamawiam maszyny</a>
+                </div>
+
+                <!-- Certificate 6 -->
+                <div class="certificate-card">
+                    <div class="certificate-icon">❤️</div>
+                    <h3>PIERWSZA POMOC</h3>
+                    <p class="subtitle-cert">Często wymagane jako uzupełnienie innych certyfikatów</p>
+                    <ul>
+                        <li><strong>Dla kogo:</strong> Wszyscy pracownicy (często obowiązkowe)</li>
+                        <li><strong>Zakres:</strong> Udzielanie pierwszej pomocy</li>
+                        <li><strong>Czas:</strong> 48h na skan</li>
+                    </ul>
+                    <div class="price">50 EUR</div>
+                    <a href="#zamow" class="btn-order">Zamawiam pierwszą pomoc</a>
+                </div>
+            </div>
+            
+            <p style="text-align: center; margin-top: 40px; font-size: 1.1rem;">
+                📌 <strong>Nie widzisz swojego szkolenia?</strong> 
+                <a href="#zamow" style="color: var(--primary-red); font-weight: 600;">Kliknij tutaj - pełna lista 30+ szkoleń</a>
+            </p>
+        </div>
+    </section>
+
+    <!-- TESTIMONIALS -->
+    <section class="section testimonials">
+        <div class="container">
+            <h2 class="section-title">⭐ Co mówią nasi klienci?</h2>
+            <div class="testimonial-grid">
+                <div class="testimonial">
+                    <div class="testimonial-stars">⭐⭐⭐⭐⭐</div>
+                    <p class="testimonial-text">"Potrzebowałem VCA do pracy na budowie w Amsterdamie. W piątek zamówiłem, w niedzielę miałem skan, w poniedziałek zacząłem pracę. Oryginał przyszedł po tygodniu. Polecam!"</p>
+                    <p class="testimonial-author">Marcin, 34 lata, elektryk</p>
+                </div>
+                <div class="testimonial">
+                    <div class="testimonial-stars">⭐⭐⭐⭐⭐</div>
+                    <p class="testimonial-text">"Szkolenie online było super wygodne - robiłam w domu po pracy. Certyfikat przyszedł szybko, firma uznała bez problemu. Mega!"</p>
+                    <p class="testimonial-author">Karolina, 28 lat, magazynierka</p>
+                </div>
+                <div class="testimonial">
+                    <div class="testimonial-stars">⭐⭐⭐⭐⭐</div>
+                    <p class="testimonial-text">"Najlepsza decyzja! Zainwestowałem 500 EUR w 3 certyfikaty i teraz zarabiam 1200 EUR więcej miesięcznie. Zwróciło się po pół miesiąca!"</p>
+                    <p class="testimonial-author">Tomasz, 35 lat, operator maszyn</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="section">
+        <div class="container">
+            <h2 class="section-title">❓ Najczęściej zadawane pytania</h2>
+            
+            <div class="faq-item">
+                <div class="faq-question">❓ Czy te certyfikaty są legalne?</div>
+                <div class="faq-answer">✅ TAK! Każdy certyfikat ma unikalny numer kontrolny, który możesz zweryfikować online na stronie niemieckiego organu certyfikującego.</div>
+            </div>
+            
+            <div class="faq-item">
+                <div class="faq-question">❓ Kiedy dostanę certyfikat?</div>
+                <div class="faq-answer">✅ Skan w 48 GODZIN na email (w 99% przypadków!). Oryginał pocztą w 7-10 dni roboczych.</div>
+            </div>
+            
+            <div class="faq-item">
+                <div class="faq-question">❓ Kiedy muszę zapłacić?</div>
+                <div class="faq-answer">✅ DOPIERO po otrzymaniu skanu certyfikatu. Najpierw widzisz dokument, potem płacisz. Zero ryzyka!</div>
+            </div>
+            
+            <div class="faq-item">
+                <div class="faq-question">❓ Czy muszę znać niemiecki?</div>
+                <div class="faq-answer">✅ NIE! Cały proces odbywa się w języku polskim. Certyfikat jest po niemiecku (tak jak powinien być), ale Ty nie musisz znać języka.</div>
+            </div>
+            
+            <div class="faq-item">
+                <div class="faq-question">❓ Czy muszę gdzieś jeździć?</div>
+                <div class="faq-answer">✅ NIE! Wszystko online. Materiały szkoleniowe dostępne 24/7 - oglądasz kiedy chcesz, gdzie chcesz.</div>
+            </div>
+            
+            <div class="faq-item">
+                <div class="faq-question">❓ Czy certyfikat jest uznawany w całej UE?</div>
+                <div class="faq-answer">✅ TAK! Niemieckie certyfikaty są zgodne z normami europejskimi i uznawane w większości krajów UE (Niemcy, Holandia, Belgia, Austria).</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FORM SECTION -->
+    <section class="form-section" id="zamow">
+        <div class="container">
+            <div class="form-container">
+                <h2>👉 ZAMÓW SWÓJ CERTYFIKAT TERAZ</h2>
+                <p>Wypełnij formularz, a my skontaktujemy się z Tobą w ciągu 2 godzin</p>
+                
+                <form action="#" method="POST" id="orderForm">
+                    <div class="form-group">
+                        <label for="szkolenie">Wybierz szkolenie *</label>
+                        <select id="szkolenie" name="szkolenie" required>
+                            <option value="">-- Wybierz z listy --</option>
+                            <option value="VCA Basic / VCA VOL (200 EUR)">VCA Basic / VCA VOL (200 EUR)</option>
+                            <option value="Wózki widłowe (150 EUR)">Wózki widłowe (150 EUR)</option>
+                            <option value="Podnośniki (150 EUR)">Podnośniki (150 EUR)</option>
+                            <option value="Praca na wysokości (120 EUR)">Praca na wysokości (120 EUR)</option>
+                            <option value="Maszyny budowlane (180 EUR)">Maszyny budowlane (180 EUR)</option>
+                            <option value="Pierwsza pomoc (50 EUR)">Pierwsza pomoc (50 EUR)</option>
+                            <option value="Inne - opisz w uwagach">Inne - opisz w uwagach</option>
+                        </select>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="imie">Imię i nazwisko *</label>
+                        <input type="text" id="imie" name="imie" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="data_urodzenia">Data urodzenia *</label>
+                        <input type="date" id="data_urodzenia" name="data_urodzenia" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="email">Email *</label>
+                        <input type="email" id="email" name="email" placeholder="twoj@email.pl" required>
+                        <small style="color: var(--text-light);">Na ten adres wyślemy dostęp do materiałów i skan certyfikatu</small>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="telefon">Numer telefonu *</label>
+                        <input type="tel" id="telefon" name="telefon" placeholder="+48 XXX XXX XXX" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="adres">Adres do wysyłki oryginału certyfikatu *</label>
+                        <textarea id="adres" name="adres" placeholder="Ulica, numer, kod pocztowy, miasto, kraj" required></textarea>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="uwagi">Dodatkowe uwagi (opcjonalnie)</label>
+                        <textarea id="uwagi" name="uwagi" placeholder='Np. "Czy można szybciej?", "Potrzebuję faktury VAT", itp.'></textarea>
+                    </div>
+                    
+                    <div class="checkbox-group">
+                        <input type="checkbox" id="regulamin" name="regulamin" required>
+                        <label for="regulamin">Akceptuję regulamin i politykę prywatności *</label>
+                    </div>
+                    
+                    <div class="checkbox-group">
+                        <input type="checkbox" id="platnosc" name="platnosc" required>
+                        <label for="platnosc">Potwierdzam, że przeczytałem/am informację o płatności PO otrzymaniu skanu certyfikatu</label>
+                    </div>
+                    
+                    <button type="submit" class="submit-btn">WYSYŁAM ZAMÓWIENIE → Otrzymam dostęp w ciągu 2h</button>
+                    
+                    <p style="margin-top: 20px; font-size: 0.9rem; color: var(--text-light); text-align: center;">
+                        🔒 Twoje dane są bezpieczne. Nie sprzedajemy ich osobom trzecim.
+                    </p>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-contact">
+                <h3>📞 Masz pytania? Skontaktuj się z nami!</h3>
+                <p>📧 Email: <a href="mailto:kontakt@partner-mwat.pl">kontakt@partner-mwat.pl</a></p>
+                <p>📞 Telefon: <a href="tel:+48510517273">+48 510 517 273</a> (pon-pt 9:00-18:00)</p>
+                <p>🌐 <a href="https://www.partner-mwat.pl" target="_blank">www.partner-mwat.pl</a></p>
+            </div>
+            
+            <p style="margin-top: 30px; font-size: 0.9rem; opacity: 0.8;">
+                🏢 MWAT Spezialisiertes Kurszentrum UG<br>
+                Karl-Marx-Str. 1, 15230 Frankfurt an der Oder, Niemcy
+            </p>
+            
+            <p style="margin-top: 20px; font-size: 0.85rem; opacity: 0.7;">
+                © 2025 MWAT Spezialisiertes Kurszentrum UG. Wszystkie prawa zastrzeżone.
+            </p>
+        </div>
+    </footer>
+
+    <script>
+        // Smooth scroll dla linków
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+        
+        // Form submission (dostosuj do swojego systemu)
+        document.getElementById('orderForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            // Tu możesz dodać integrację z Systeme.io, Zapier, lub innym systemem
+            alert('Formularz działa! Teraz podłącz go do swojego systemu (Systeme.io, Zapier, itp.)');
+            
+            // Przykład: wyślij dane do Systeme.io webhook
+            // const formData = new FormData(this);
+            // fetch('TWOJ_WEBHOOK_URL', {
+            //     method: 'POST',
+            //     body: formData
+            // });
+        });
+    </script>
+
+</body>
+</html>

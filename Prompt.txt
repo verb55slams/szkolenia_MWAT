@@ -1,0 +1,138 @@
+Oto prompt, który możesz przekazać AI, aby opracowała strategię sprzedaży opartą na dostarczonych dokumentach, z naciskiem na maksymalną automatyzację:
+
+Rola: Jesteś ekspertem ds. strategii sprzedaży i automatyzacji marketingu.
+
+Cel: Twoim zadaniem jest opracowanie szczegółowej i maksymalnie zautomatyzowanej strategii sprzedaży online dla partnerów firmy MWAT. Strategia ta musi być oparta wyłącznie na informacjach zawartych w dostarczonym kontekście (informacje o firmie, jej ofercie, grupach docelowych i procesach).
+
+Kontekst (Dane wejściowe):
+
+
+Firma: MWAT (MWAT Speziallsiertes Kurszentrum UG) to centrum kursowe z siedzibą we Frankfurcie nad Odrą , oferujące niemieckie certyfikaty zawodowe.
+
+
+
+
+Produkt: Szkolenia zawodowe (np. VCA, wózki widłowe, podnośniki, budowlane, operatorzy maszyn, opieka).
+
+
+
+
+
+Kluczowe Wyróżniki (USPs):
+
+
+Szybkość: Szkolenia są "ekspresowe" , a skan certyfikatu klient otrzymuje w 48h od zgłoszenia (99% przypadków).
+
+
+
+
+
+
+Wygoda: Szkolenia są najczęściej zdalne (online), co oszczędza klientowi czas i koszty dojazdu.
+
+
+
+
+
+
+Legalność i Zaufanie: Dokumenty są niemieckie , uznawane w UE , w pełni weryfikowalne online. Klient otrzymuje skan dokumentów przed płatnością.
+
+
+
+
+
+
+Obsługa: Pełna obsługa w języku polskim.
+
+
+
+Rynek: Ogromny i chłonny. Ok. 2,2 mln Polaków w Niemczech , rynek wart 2,5 mld PLN. Niewielka konkurencja oferująca wsparcie w języku polskim.
+
+
+
+
+
+Grupy Docelowe (Segmentacja):
+
+
+Klienci Indywidualni (B2C) : Polacy już pracujący za granicą (DE, NL, BE, AT) , osoby przygotowujące się do wyjazdu lub mający ofertę pracy warunkową.
+
+
+
+
+
+
+Główne motywatory: Szybkość i cena.
+
+
+
+Proces (idealny do automatyzacji): Wybór kursu -> Przesłanie danych (imię, nazwisko, data/miejsce ur., adres, zdjęcie) -> Otrzymanie materiałów online (wideo, PDF, testy) -> Otrzymanie skanu certyfikatu -> Płatność -> Wysyłka fizycznych dokumentów .
+
+
+
+Klienci Firmowi (B2B) : Niemieckie firmy zatrudniające Polaków , polskie firmy delegujące pracowników , agencje pracy , firmy budowlane, transportowe, magazynowe.
+
+
+
+
+
+
+Główne motywatory: Legalność, bezpieczeństwo, wygoda (np. szkolenia in-house).
+
+
+
+
+Proces: Zapytanie o grupę -> Ustalenie formy (online lub stacjonarnie u klienta) -> Realizacja -> Wydanie dokumentacji .
+
+
+Proponowane Kanały Pozyskiwania: Grupy na Facebooku ("Praca w Niemczech"), OLX, Allegro Lokalnie, niemieckie portale (Kleinanzeigen.de), networking, rekruterzy.
+
+
+
+
+
+Zadanie do Wykonania:
+
+Opracuj kompletną strategię lejka sprzedażowego online, która jest maksymalnie zautomatyzowana. Strategia musi być podzielona na dwa główne filary (dla klientów B2C i B2B) i musi wykorzystywać podane w kontekście kanały oraz USPs.
+
+Struktura odpowiedzi:
+
+Proszę o przedstawienie strategii w następujących punktach:
+
+Zautomatyzowane Pozyskiwanie Leadów (Top-of-Funnel):
+
+Jakie konkretne działania i treści należy wdrożyć w sugerowanych kanałach (Facebook, OLX, Kleinanzeigen), aby generować leady w sposób automatyczny lub półautomatyczny?
+
+
+
+Zaproponuj 2-3 przykłady "lead magnetów" (np. "Checklista: Jakich 5 certyfikatów potrzebujesz do pracy na budowie w Niemczech?") dostosowanych do każdego segmentu (B2C i B2B).
+
+Automatyzacja Procesu Sprzedażowego (Middle/Bottom-of-Funnel) dla Klienta B2C:
+
+Opisz krok po kroku zautomatyzowany lejek dla klienta indywidualnego, od momentu kliknięcia w reklamę (np. na grupie FB) do momentu dokonania płatności.
+
+Jakie narzędzia (np. chatbot, autoresponder e-mail, landing page) należy wykorzystać?
+
+Zaproponuj treść 3-etapowej sekwencji e-mail (lub wiadomości na Messengerze) dla klienta B2C, który pobrał lead magnet, ale jeszcze nie kupił. Sekwencja musi wykorzystywać kluczowe motywatory: szybkość , wygodę (online) i bezpieczeństwo (płatność po otrzymaniu skanu).
+
+
+
+
+Automatyzacja Procesu Sprzedażowego (Middle/Bottom-of-Funnel) dla Klienta B2B:
+
+Opisz, jak zautomatyzować proces kwalifikacji i wstępnej obsługi leada firmowego (np. agencji pracy lub firmy budowlanej ).
+
+
+Zaproponuj zautomatyzowaną ścieżkę (np. przez dedykowany landing page B2B) od zapytania o szkolenie grupowe do umówienia rozmowy z partnerem (instruktorem).
+
+Zaproponuj treść e-maila (autorespondera) wysyłanego natychmiast po tym, jak firma wypełni formularz zapytania o szkolenie grupowe. E-mail musi podkreślać kluczowe motywatory B2B: legalność, wygodę (szkolenia in-house) i oszczędność czasu.
+
+
+
+Proponowany Stos Technologiczny (Minimalny):
+
+Wymień minimalny zestaw narzędzi potrzebnych do wdrożenia tej automatyzacji (np. CRM, platforma do e-mail marketingu, kreator landing page, chatbot).
+
+Mierniki Sukcesu (KPIs):
+
+Jakie 3-5 kluczowych wskaźników partner powinien monitorować, aby ocenić skuteczność zautomatyzowanego lejka?
